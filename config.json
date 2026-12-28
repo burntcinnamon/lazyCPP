@@ -1,0 +1,5 @@
+{
+    "supEditors": ["vscode", "sublimeText"],
+    "editor": "vscode",
+    "autoIndent": true
+}
