@@ -1,8 +1,8 @@
 # LazyCPP - C++ for lazy people!
 
-LazyCPP is a automation script made in Python, designed for people who are fed up of writing "#include \<iostream>" in every project.
+LazyCPP is a keyboard automation script written in Python, designed to make C++ boilerplate generation easier.
 
-LazyCPP is intended for use in C++ only.
+LazyCPP is designed exclusively for C++ use.
 
 
 ## Getting Started
